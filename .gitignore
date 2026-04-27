@@ -1,0 +1,6 @@
+# Ignore LTspice simulation data
+*.raw
+*.net
+*.log
+*.op.raw
+*.awb
